@@ -1,0 +1,43 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Header and footer */
+header, footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+}
+
+/* Column setup */
+.col {
+    float: left;
+    width: 33.33%;
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+/* Unique background colors */
+.left {
+    background-color: #f2a2a2;
+}
+.middle {
+    background-color: #a2d2f2;
+}
+.right {
+    background-color: #b0f2a2;
+}
+
+/* Clearfix to ensure footer stays below columns */
+.clearfix::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+/* Footer */
+footer {
+    clear: both;
+}
